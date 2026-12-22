@@ -36,10 +36,10 @@ print(k.x[0])
 
 # TODO 4: plot the measured data (points) and your fitted curve (line) together.
 #         Save as kinetics.png.
-C_fitted = C0 * np.exp(-k.x[0] * t)
+Cfit = C0 * np.exp(-k.x[0] * t)
 
 plt.scatter(t, C, label="Measured data")
-plt.plot(t, C_fitted, label="Fitted curve")
+plt.plot(t, Cfit, label="Fitted curve")
 
 plt.xlabel("Time")
 plt.ylabel("Concentration")

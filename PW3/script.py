@@ -123,8 +123,3 @@ print("Corr between cadmium and malignancy(After third variable):",r4)
 #BONUS
 
 print(df["target"].value_counts(normalize=True))
-
-
-
-
-
