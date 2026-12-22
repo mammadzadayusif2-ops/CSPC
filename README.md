@@ -188,3 +188,84 @@ The equivalence point is estimated as the volume at which the pH changes most ra
 This practical demonstrated how numerical optimization can be applied to mathematical functions and chemistry problems. Gradient descent, Newton's method, and SLSQP were compared to understand how optimization methods behave under different conditions.
 
 The chemistry applications covered fitting a reaction rate, calculating chemical equilibrium, and estimating a titration's equivalence point using numerical differentiation. NumPy and SciPy provided the numerical tools, while Matplotlib was used to visualize the results.
+
+---
+
+## PW3 - Statistical Data Analysis
+
+### Part 1: Heart Disease Dataset
+
+**What I built:**
+
+- Loaded and explored the heart disease dataset using Pandas.
+- Examined the dataset's dimensions, first observations and descriptive statistics.
+- Created histograms to visualize the distributions of age, cholesterol, resting blood pressure and maximum heart rate.
+- Applied the Shapiro-Wilk test to assess the normality of the continuous variables.
+- Calculated the mean maximum heart rate (`thalach`) separately for patients with and without heart disease.
+- Calculated 95% confidence intervals for both groups.
+- Visualized the relationship between age and maximum heart rate.
+
+**Normality testing:**
+
+The Shapiro-Wilk test was used with a significance level of 0.05.
+
+The results were used to determine whether there was sufficient evidence to reject the assumption of normality for each continuous variable. The test results were also compared with the histograms.
+
+**Confidence intervals:**
+
+The 95% confidence intervals were calculated using the sample standard deviation, sample size and critical value from the t-distribution.
+
+The results were visualized using a bar chart with error bars, allowing comparison of the mean maximum heart rates between the two groups.
+
+**Outputs:**
+
+- `heart_disease.png`
+- `thalach_confidence_intervals.png`
+- `age_thalach.png`
+
+### Part 2: Chemicals and Cancer Dataset
+
+**What I built:**
+
+- Loaded the chemicals and cancer dataset using Pandas.
+- Calculated Pearson correlation coefficients between benzene, cadmium and malignancy.
+- Compared the initial associations to determine which chemical appeared more strongly associated with malignancy.
+- Restricted the dataset to observations with a pollution index between 40 and 60.
+- Recalculated the correlations within the restricted dataset to investigate the influence of pollution as a potential confounding variable.
+
+**What the analysis investigated:**
+
+The initial correlation analysis showed how strongly each chemical was associated with malignancy across the entire dataset.
+
+However, correlation alone cannot establish causation. Pollution can influence both chemical exposure and malignancy, potentially creating misleading associations.
+
+By restricting the pollution index to a narrower range, the analysis investigated whether the original associations remained when pollution levels were more comparable.
+
+The changes in correlation coefficients were used to evaluate the potential confounding effect of pollution.
+
+### Part 3: Categorical Balance and Entropy (Bonus)
+
+**What I built:**
+
+- Examined the distribution of the categorical `target` variable using normalized value counts.
+- Calculated Shannon entropy to quantify how balanced the categories were.
+
+The entropy formula is:
+
+$$
+H(X)=-\sum_{i=1}^{n}p_i\log_2(p_i)
+$$
+
+For a binary variable, entropy ranges from 0 to 1 bit.
+
+A value closer to 0 indicates a more imbalanced distribution, while a value closer to 1 indicates a more balanced distribution.
+
+### Conclusion
+
+This practical introduced statistical techniques for exploring datasets, assessing distributions, estimating uncertainty and investigating relationships between variables.
+
+The heart disease analysis focused on descriptive statistics, normality testing, confidence intervals and visualization.
+
+The chemicals and cancer analysis demonstrated the limitations of simple correlation and investigated how a potential confounding variable can influence the apparent relationship between chemical exposure and malignancy.
+
+Finally, Shannon entropy provided a way to quantify the balance and predictability of categorical data.
